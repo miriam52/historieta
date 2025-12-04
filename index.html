@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Las Tres Leyes de Kepler • Cómic definitivo</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Fredoka+One&family=Patrick+Hand&family=Space+Mono&display=swap');
+
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            color: #fff;
+            font-family: 'Patrick Hand', cursive;
+            line-height: 1.6;
+        }
+        h1 {
+            font-family: 'Fredoka One', cursive;
+            text-align: center;
+            font-size: 4rem;
+            margin: 40px 0 10px;
+            background: linear-gradient(to right, #ffd700, #ff6b6b, #00ffff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 0 30px rgba(255,215,0,0.5);
+        }
+        .subtitulo { text-align:center; font-size:1.6rem; opacity:0.9; margin-bottom:40px; }
+
+        /* Índice bonito */
+        .indice {
+            max-width: 700px;
+            margin: 0 auto 60px;
+            padding: 30px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            text-align: center;
+        }
+        .indice a {
+            display: inline-block;
+            margin: 12px 20px;
+            padding: 15px 25px;
+            background: rgba(255,215,0,0.2);
+            border: 3px solid #ffd700;
+            border-radius: 50px;
+            color: white;
+            text-decoration: none;
+            font-size: 1.5rem;
+            transition: all 0.3s;
+        }
+        .indice a:hover { background:#ffd700; color:black; transform:scale(1.1); }
+
+        /* Cada página */
+        .pagina {
+            max-width: 1000px;
+            margin: 80px auto;
+            background: rgba(10,10,40,0.95);
+            border-radius: 30px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.8);
+            border: 4px solid #ffd700;
+        }
+        .header-ley {
+            background: linear-gradient(to right, #667eea, #764ba2);
+            padding: 30px;
+            text-align: center;
+            font-family: 'Fredoka One', cursive;
+            font-size: 3.5rem;
+            letter-spacing: 3px;
+        }
+        .paneles {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            padding: 40px;
+        }
+        .panel {
+            background: white;
+            color: #000;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 10px 10px 0 #000;
+            transform: rotate(-1deg);
+            transition: transform 0.3s;
+        }
+        .panel:hover { transform: rotate(0deg) scale(1.02); }
+        .panel img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-bottom: 6px solid #ff6b6b;
+        }
+        .texto {
+            padding: 20px;
+            font-size: 1.4rem;
+            min-height: 180px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        .kepler-img { font-size:120px; text-align:center; padding:20px; background:#fff; }
+
+        .formula {
+            background: #000;
+            color: #0f0;
+            font-family: 'Space Mono', monospace;
+            font-size: 3rem;
+            padding: 30px;
+            text-align: center;
+            margin: 30px 40px;
+            border: 4px solid #0f0;
+            border-radius: 15px;
+            text-shadow: 0 0 20px #0f0;
+        }
+
+        .pie {
+            text-align: center;
+            padding: 60px;
+            font-size: 2rem;
+            background: linear-gradient(to top, #141e30, #243b55);
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Las Tres Leyes de Kepler</h1>
+    <p class="subtitulo">Un cómic épico y 100% veraz sobre cómo los planetas bailan alrededor del Sol</p>
+
+    <div class="indice">
+        <a href="#ley1">Primera Ley</a>
+        <a href="#ley2">Segunda Ley</a>
+        <a href="#ley3">Tercera Ley</a>
+    </div>
+
+    <!-- =================== LEY 1 =================== -->
+    <div class="pagina" id="ley1">
+        <div class="header-ley">PRIMERA LEY</div>
+        <div class="paneles">
+            <div class="panel">
+                <div class="kepler-img">🧑‍🔬✨</div>
+                <div class="texto">¡Kepler revisando los datos de Tycho Brahe hasta altas horas de la noche!</div>
+            </div>
+            <div class="panel">
+                <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIAJQBDQMBIgACEQEDEQH/xAAcAAACAwEBAQEAAAAAAAAAAAAAAQIEBQMGBwj/xABHEAABAwIEAgcEBgYGCwAAAAABAAIRAwQFEiExQVEGEyIyYXGBFEKRoRUjUoKxwRZicpLR8CQlQ2Nz8QczNERTVHSio7Lh/8QAGgEBAAMBAQEAAAAAAAAAAAAAAAECAwUEBv/EADARAAIBAgIGCgIDAQAAAAAAAAABAgMREiEEEzEyQVEFInGBkaGx0eHwUsEzQ2Fy/9oADAMBAAIRAxEAPwD4ePPZONN5n5JIB1QDiDG/iEMdlfOUO8ClKEA9BEj4pvIkQZ8dpSHr4QmDl4S3hKAIbkLg7We7H5qKD5lDXZfVAM91vkkUAlp0RE7boBacUy4kRwVm0sbu8dltLatWdypsLvwWj+jV9R1valpZf9TcNafgJPyV1CTzSM5VYRdmzEQtv6OwilPtGN03u4i2tnv+bsqI6OMEF+K1Tzy06fylynVvmvErrlwT8H+zECZW0bno8xvYw2+qEfbumt/BpU6dxgDmVXnCLoZIIaL6Z159XomBfkvP2Gtl+D8vcwm94JzMnxW0Lno68HrMNvqR5suw78WpFvRqoOzVxWifGnTqD8Wpq/8AUNdzi/vZcxSmNxrHitkYZhVYf0XHaTXcG3Nu9nzAcE/0ZxCoD7G62vRxNtcNefhM/JNVLhmNfT4u3bl6mKPe1QSTBO8cl3vLS5s39XdW9Wi4HaowtKrxodVm1baapp5oP52RCZG3anT4JAISEwiOJRBJ0CCCBqIQASYy8AkhCAEIQgBCEBAMnRJMlJAdKYYZzvy6aCJ1UQS2YMTpojL3iQdEOJ0bJgcDwQDBJZlgRO8fmoweCCkgJdpoIIEKUMyEuJD5ENjSOa5lTpRm7RgRyQEdfRdaFJ9ao2nSY573aBrQST5ALVtsHZTt2XeM1jaW7xNOmGzWrfst4D9YwOUp1ccNCm6hg9EWNEiHPac1ap+0/f0EBaKFs5GOtcnamr+n3sH9BNswHY3eU7GRpRA6ysfujb7xCBiOFWemHYaKz/8Aj4gc5/cHZ+MrIBLny7M9xMkT3lzdsNh4JjS3UNU5b7v5L72mnd47il03q6l7VbS4U6f1bB91uiyyUAE7JkCPFUcnLNmkYRirRViMoQQhQWBXrQuFhfZGZmFjA90xl7Q+KpMcWulpg81cs2vNhfFr4Y1rM7Y73bEeSApnTgkmTP8AmkgAKTXEGRugu+ry5W7zPFCA1LXHsVt2dWy7qVKQ/sq31jPg6QrHt+E3umIYX7M8717B2X/xuMfCFhDfeCpjLplzF3iOKuqkuOZk6MNqVn/mRuN6OVr6m+rgdVuJMbq9lJpbVZ5sP5Ssa4oVrd5pXNF9J43a9pBHoVs9Eektz0cuqtSl27eu3q69IGC5vMHgRJX0ahi46W4vZ29rStLvC6rMtelVYOtt3gEyQeHCRosKtZxd8ORvSp3jZyuz5FQtLqs3Nb21V4HvMYSudZlVjiysHtczTK7cL9AYhgtrSo5BTbQDW6dWNG+i8P0zwdtXo9Wu3Q6vZuaGVqZ1dTJgtd5EgiV4qHSCqTwtWPZV0PBDEmeJ6OYXRxOrde0OeGUKIqdioxhP1jG7u02cT6K3+jT7l1JmHVxXDqL6vWFjocBUqNEEAwCKcjNG/FYdKtVptqMpvLWVWhlQD3hII+YB9Fct8ZxG3t2W9C6LGNZlaAAY1cdD9537xXRPCaVv0Rva7AadxbZQ1rqhl31eYMLQdOIqN1Gm651+jNzTdWbSr0qxo27a1QtZUytml1hGbLlBAHE68FSpY1iNLMBdOhwAc1zQ4OgNA0I4BrfhKZxvEjbG39pcKRZ1cNaBoG5YmJ7pj/JAZhI4JJujgkgAJwkhACFLI5BaRulhdEUBSaC4wFIMcCgHbsfUqhlKmaj3dlrQCSSeQC3i216PtioyndYqIOR0Op23nwc/w2Hmhzh0ctwxsfS9Vsud/wAow+6P1yOPAHxWC5jyRIdJ1krX+Pt9DD+X/n1+PXs29L26rXdd9a5rPrVXmXPcSSVX3C6OpungfEqJaGjjKzd+JsrLJAWu6vOdpj1URHvKVMMLwKhIbxIEn4SFJ7DBAB335qCTmN9DCPWUSRoUboBKbTBmAQNwUyS8thjWwAOzxUhQeWucBtupsRcRqEvzNhp4AcByXa36s2l11j4qZWdWM0T2tR4rjUaZkNHKGqzbOiyvW5M0sZ2o7vaG6gm5SOwSU3OhoDCY3IPNGVzhmiUAmkCZnbgUtMvGfLRNzSBqISOyASY3SCfpKA6UxTNN+fPn0yQJHjKv4RiFbBMSs8Us61N9ak4PLADprBa6RxHKdCs7K4DMRAcoTqoaTVmE7H22v/pBwTE7TOXtoPI7dKqDmafPivP0sSdigdS6P4jbMvHVgfZ7js9c0Tp2tD5br5kNVOmSxwc0kOGoI4Lx09ApU5uaPVPS6k4YT6V0v6DUjhdfGMNaLd9Cl1txQA+rP2svIjkNI5cfmjt9d16Jzv0htXOaMuK0WZqjW7XTBuY+2PmPJeecI4GfJexU3BWbueRVVU4Wa2r7wIIQrOHWla+vKdtbAGtU0YCYkqyV3ZBtJXZWTbuF3vbSvZ13ULqi+lVbu1wXAhGmnZhNNXQc/NJCSgksda1Re8ObAXIoVsTK4UdLcgOl0xxhbmDinaUKuMVmteLd2S3a4aPrEaejRr5wsOiJfqJ02W10lm1baYS0w2ypDrBzqv7Tj8wPRXhknLkZVes1Dn6cfYyajn3FZ1Wq4vqPcXOcfeJ3JUj2dFyomAtG0ti8gjdUcrK5qo4pYTnb2+dsxKujDpZOVb+DYI+67oAYzvVDwXpKeB2DW5XNq1TGrphcuv0hGm7Nnb0fopzV7HzWphxEkCFxubY0QHkNOedjr6jgvp930ZoVGTaPyujRtQyD6ryOKYWKTntqMhw0LSO6r6Np0au6zLSuj3DM8e8OaDTJ0GsKVKnIzeK717ZwL3NHYa4BxnnMePAqPdaY2XQjZnKndOwxUa12ZwDo4HiuZrCTAMEyoPdmeTkA1HZ4KVRj4FV1OGPPZIBAMbgeSnEQooYrKxQFUWd8Gua6mGMzHwzDZVAWZAMrpg6jir1o6kcLu25AHtyuzB5BeCR2SJjTdQ3clJIz26uA4+K7s7DRt6LnSbmOsgDjwXSrDQQDOnBTErLPIbmZmkqt4KzTMtAVdwhxHikhDkJSLnFsHZRUsvCI81UuR57qRLOrgA5s3eJ4eSiRCSAEJjjpKBtsgLFpc1LavTrUHllWk4Pa4cCFpdIKNOtTo4taMDKF4T1lMbUqw7zfI7jwMcFi8Vu4D/TbW/wl39tTNeh/i0wTp5tzBaQ63V5+pjV6rVTlt7PjaYI30Xqv9H9GcWfcuALaFMxPBx0/ivMZjHgQrFtfXVrSqU7eu+mx5GbKYlTRmoVFJ8CNJpSq0pU4u1z6ni1KxvbN7b+jnZTYXad5unDxXym8NuLip7H1nUZux1sZo8Y0X0S0vvabGlVedalMT5r5xWaGVajB7riF7NOkpYZI5fREJU8cG3l4ESNJUIU4kIY/KIXOO2dhTDdQudVsDyKgXO+0kSTuVLaKpM0ejlAXOO2NFwlr67cw8AZPyChjFc3V/c1y7Mald783OSSrfQ7s9JsOP98IXKvid8HNcaxFVgNNzokkTqtP6+8y/ufYv2ZjDDgvTYW1jg08d1jsxa+Y5+W5cOsOZ+g7RgDlyW7hN3XfSpUDUL291lONtl5azeHI6GixTnmfSLS2ZQtKNAd0DM48yd1b6qmIyTHiFUpXRr29CsDLXs+fFW6NWNPVfGVcTk29p9nFNQWHYRdSfnGXgsPpbbsfQp3Pvdxx58vwK3K9Yk5hvwWF0luurs6bO45zy/yAEA+srfQsWui0Y6Ur0W5Hza/a1rnEGDKo1HNcwmoZMaLZxDErmncGqLgtqZSA6NY5fgqQxK/Y6o5tw5pecx7I1MRyX2FLcPi9ItrDJTCuG/uza+zde7q2wMkcjP8ABTfimIOfTqPuHl7ZLDppMglSVKAEq5Q6ptlcmoAaha3qyBOXta+SkMUvm1DV9ocKjwAXaagbcFYtcRvfo6/pMc51F4GfUaS7XhxKAz6IGUkkT48EqrgIylrlfdiN2WU2OuHObTLSzQaEbcFyfit86uazrhxqhpbngbT5eSs9hRZs4UHUzPWEjT3Gjf1IUKwJGaNJgmOKuUcVvqdWo4XL2ufq6ADJiE33937J7MK7xQ0hmkafyE2oPJmaFOo9z3Evc5xO5cZKtvxW/e9jn3Di+n3TA7PDkgYrfCo6t7Q4VHANzQNh6KpcokRokroxK8bTfTFw4MfOZsDUnfgk/Erx9NlN1d2SmQWiBoRsgKakNledid657a3tLi9oLdhoCk3Fr9j6j23Lg6oczjA1+SAoE6rS6P3Hs2NWNXYNrtnyJg/IlRF3dC2Fv17hQiMkDn5c12tcQvri/tWe0OLxWAYYGhOitG6aZSdpRaKuKW/s2J3Vq3u0q76Y8g4hVQ3UjxhaHSZ2bpDijh715VP/AHlZwMJNdZim7wTZ6vBbrLh1IfZJHzXma5zXFU83k/NaFGv1NgByb+ZWW/f5rWrO8YowoU8M5y5gowpBIhYHqAiIB3TA8YQ0EmBM+CbnOcNZO2pQFnC65tLyjct1NGq2pHOCCrfSa3Fti97TGreuL6Z/Ud2m/IhZtKpDcpkzyW5fuF/gdrfNg1rUC1uARPZ1NN3wkei1jnBown1ail3e33/TEeDVdmHIfw/JaOG16lF7Cww5pkFZrXZIEH4rtSqxTcdBHNwB+CycVJHojOUJXR7zBMZdQYabwHUXaxyO2i9Pb31hVYC26aB9l4I/+L5TQxHKGzPKRoPVadS6q0bWncVW5G1TLCXtkjgcs5gNNCdDwXJ0jo6FR3O5o3Skoxws93e4tY0NKVY138GtBy+pXlMUxB11UdUqVGiePJY9a+qU203uGj2Z2O+02SJ+II9FnXF8Hgj3htxWmi6DGlmZaX0jKorHG9e95D8vYaYDhsoMfmAKgzM7s5wATME6Soh0RBdtrK6ceqcefWzOj6ZLpHwUC12VoidPguxNYUmPqUnhkdl2WOJ4/FIVaZaMxIkwZb85VsiiujnSL6ZdpAcII5idlasmONpeFr4pgMztic3aGn88lwfWE7aDQQIld7XqRaXr3PDe71bC+Ce1y46KMiU2capGp3VaV0c/MNFzJ1UNiKshg6hWJkQqzRmld7WrTa4Ctn6sb5d1KYkrnFwyuhMealWc17szGho5CY+ZKhMKpZE6pD8pDWtgAdmdfHVQASLkSgGN0IaRxRJPkgOr6jQSGuzN01iFqdGaVOt0gt6js3U0D19Qu4BgzGfULGbuty3H0b0frXFTSviBNCiOIpNMvd6mGjyctKe9d8DGtuOK2vL76mPc1XV6tSs/v1Hl7vM6rmInVMvieZ0JURoFmzayWR0dULm5eC5jdOUSgSsEKKYOqSA6taX0i4N0adTPPwUXsc0AuEA7TxUTIEcEggALUwW+FlWmvTz2dZppXDBPbafzEAjxCzAJMKbWQ1rtdeSlOzuisoqSwsv4zhz8Or5c7atB4DqFVp0qMOxH58jKzQROon1Wzht/b1rT6MxMu9lc4mlWAl1s7mObTxHruq2K4fc2NyaVzlhwzU6jT2KjeBaeKtKK3o7CkJu+Ce31KDcs7+i9PheO0LW0ZTrOuH1m0zSZcNpND7NpDu47NLhJBgkRBjdeY92IHDWNUAagc9IVDU2ukmJ0cXq291b0nUiwVGOY6ONR7wZnXv66cNzKxhGQ7zPDZN4kmTsIGsqLiYAzSPwQAkmur3t9nFLqaeZrs3Wicx8N4hAc87iwtc55bynRSZ1fV1C8uFQQWRsddZUXZy0HgomPVAScczWiBDRuABOvFWrV8WN63qyZawZx7vaCpjfafJXbTrfo+/yubky084O57QiEBUeMukg8ZCGENJJbOidQMLXPYY7UZDv5qAMFATZqCC9rARxnX5KOxOnoidDsm7SRpGkwgE4zwhRXWrVe9/WVHOc5w3PLb8lzPNAAUi6Wgdn0ABUEydEBJx7OXTedRqohAWhhWG18QrPbSyspMGatWf3KTeZP8ypSbdkRKSirsnguHDELh5quNK0ojrK9X7DOPqdgFzxvEPpG8NVtMUqLAKdCkNqdMbN/nirGLYhR9np4fhjSyypuzZnDt137Z3fOBwlZBEeavJpLCjKCcnjl3CUqb3U3h7DDm6gqITWZsNxJJJOqAQCJEjkkUkAyRrpx0SQhAdagblY5tTO4jtDKRl8EPOsFkQT2ddFBpAdIMRsdoU69V9Wq99V7nvcZc5xkk+KAi4jLoB/BFOA8EtzAakTEqJQdkBMlpeS3sg7NkmB5rWw/FmsthYX9D2qwJkU9n0iTq5h4H5FYqFMZOLuis4RmrM2b/By2g69w5/tljP8ArGiHU/B7fdPjsVluNMzDXDlJldbC9uLGuK9pWfSqAQHNO/geYWr7ThOJgi/p+wXR/wB4tmzSd4uZ7v3fgr2jLZkzO84b2a58e9e3gYIBKIjvLWucCvaFM3Nu1t1bcK9qc7R5xq31AWWSSSTv5qsouO00jOM1eLAvJp5IbEz3RPxRRcGPksa/Q9l0x8io8VPcRAd+KqWIugEZTPih0TDe7wS4zzRKAO6YVy0b/V967rCIa3sAxm7Q3VTvEFWbfq/Y7rPTl+VvVuyzl7QnXggKoOuuybjr+HgkhANp38kh3ShpOuWdRwKCc0aDQcAgJuDS1uXNm96dvRQDRrJhSGg70+HJS7Ja3KCHR2pd/MICDWuLS4NkDcptaS0mJaOPBa1rgV4+kLi66uytTr1107ID+y3vO9ArBvsMw1hZhdN13cbm6uW9kHmynt6ulaKm7XlkZOsm7Qzf3icLPB2toNvMWqutLQ6t0+sreDG/mdFzxPFfaKQtLSk20sWGW0W6lx+093vO+QnRVLi7q31ya1/XqVHOIzvd2jHgPy0XKo2m2rAqONOTDsusc4n81DkllEKm28U835L7zOR25hJSMahriWzpwSEcVQ1EhPX0SQAhCZ0EIBITEcUa8EAJEJkygIACIQQkgGpVHvflD3ZsogeAUAnPBAJCfd0QT4QgLFleXFlVFa0rPo1AIzMdBWoMap3Q/rfD7e6Mwa1MdVU+LdD6grCBTKspySsjOVKEndrPzN52H4LXDXUsQrWReJY27pZwfvM/MKB6OXtQf0Opa3g5W1y1xH3ZB+SxAYMjdSLnOdLt1bFF7UV1c1uy8c/YuXGE4laz7Rh91Tji+i4KifJXrbFb+1EW19cUwNg2qQrg6U4yWxUves/xaTH/AItKdR8WTesuCfe1+mYivWpcLG+yMzMyszumI7Q+KunpJdOEVbTDqvi+zZ+QUmdI67AWtw/CmB3eAsmajf8AJMMOfkRiq/j5/Bh+Kbd4gnyW1+kl2B9XbYdS5ZLNn8Ej0pxnLDLw0x/dU2U//UJaHN+HyMVb8V4/BUt8IxK4jqMPuqk7FtFxHxVz9G7yl/t1ezs/8e5aHH7oJd8lRuMVv7kRcXtzUBPddVJCpHclLwWxC1Z7Wl3ffQ3Ba4Da617+5vX8WWtLI395/wDBH06LWRg+H21lG1Ujrav7ztvQBYQidUzHBNY1u5DUxe+2+322He7uq95UNW6rVKtVx1dUcSVXG6ELM1SSVkEoQhCQCkAAYdMeCiE90A35J+rzR+slulCAJQDGicFpg7pEQkEAwAZk8NE3AQMpnTXwQAdwJjVBa465d0A2CXAFQ5oQgBCEIAQhCAEIQgJM74UeCEIATZq4+RTQgJVCXNa52riIny0UAhCAXFCEICbu6oIQgAqQEtd5IQgED20HuhCEAkIQgBCEIAUqgio4cihCAUdmUkIQApf2fqhCAH+7+yFFCEB//9k=" alt="Órbita elíptica">
+                <div class="texto">Los planetas NO giran en círculos perfectos.<br>¡Sus órbitas son elipses!</div>
+            </div>
+            <div class="panel">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3_VvnK8LaXFV6Ao6kcIaJper-wM8y9bhYQw&s" alt="Elipse con focos">
+                <div class="texto"><strong>¡El Sol está en uno de los dos focos de la elipse!</strong></div>
+            </div>
+            <div class="panel">
+                <div class="texto" style="font-size:2rem; color:#d40000;">
+                    <strong>Primera Ley (1609):</strong><br>
+                    Todo planeta describe una elipse con el Sol en uno de sus focos.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- =================== LEY 2 =================== -->
+    <div class="pagina" id="ley2">
+        <div class="header-ley">SEGUNDA LEY</div>
+        <div class="paneles">
+            <div class="panel">
+                <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBw8QDw8NDQ8NDQ0NDQ0NDQ0NDw8NDQ0NFREWFhURFRUYHSggGRolGxUVITEhJSorLi4uFx8zODMsNygtLisBCgoKDg0OFhAQFSsfHR0rLSstLS0rKzQtLSstLS0uLTUtKy0tLS0tLS0yLTArKysrLSstKystKy0vKy0tLSstK//AABEIAMIBAwMBIgACEQEDEQH/xAAbAAADAQEBAQEAAAAAAAAAAAAAAQIDBAUGB//EAEEQAAICAQEEBgYIBAMJAAAAAAABAgMRBBIhMUEFE1FhcYEGFDIzkaEiQlNUYnKxwUNSgpIVI9EWc3STpLLC4fH/xAAaAQEBAQEBAQEAAAAAAAAAAAAAAQIDBAUG/8QAJBEBAQEAAgICAgEFAAAAAAAAAAECAxEEEjFBIVEyEyJCYXH/2gAMAwEAAhEDEQA/APxUAAyGAAADAAAYARQMBgIYDAQwGQGAGMBYHgMDwAgKwBAhFBgCQKwLBRIFYFgCQZRICAYgEIoRQgGAGQwAqAYAADACKBgMAAEMABAMgBoMDQAh4GkPBAsDwMYCwGB4HgCcBgrAYAnAsF4FgCcCwXgloCcCKYsFEiZQgJAYmUIYhgZAAyoAAZADAAoGAwAEB1VaGyUdvCrrf8S59XB+Gd78kyDmGdihp4cZWXy5qC6qt+b3j9faWKq6qu9R25eOZAY1aayXsQnLwjJmz6PsXvOrq/31kK/k3n5Gdmqtl7Vlkv6ml8FuMoxS4biDqWjjzv039M5z/SIdRV95j5UXy/Y50NIDoVFP3n/prf8AUpaerlqY+dF8f2OdIrBOx0epx5ajSvxnKD+cRro61rMFC1dtM4WfJPJgohsL/TtHYqzTWR9uE4/mi0ZYOuvU2x9mya7tptfB7jR6vO6yqqxduz1cvih2PPwLB6Dqol7Mp1S5KxbcPDaW9fMyv0VkFtNKUPtK31lfxXDzA48CaLaE0BDQmimhMogRTEyiWIpkgIBiAyGJDNIBgBFMAGlvS45aSXNgCOrT6OUo9ZJxrqz7yfB/lXGTNFVGnDuirLuKob+jX32d/wCH4mGo1E7HtTeWuHJR7kuQG/rNdfuIKUlwuuSlJPtjB7o+LyzmtnKctuyUpyf1pPL8PDuJQ0QCKQikQNIaBIpIgSRaQJFpAJItRGomkYmexCiVsmigWoE7Vjsg4nRsCcB2OZxCuyUHtVylCXDMXh+faayiZSR6PHx7a7vxGbWvXVz3WwVcvtqljL/FXw81jwMdRpJRW1lTrb3WQeY+fY/Eloqi+Vbbg8Z3STWYyXY1zPXvxs6/j+Kz25mS0d7ojYs0rZmt86M5yv5q2+K/DxXI4meLWLm9VtDJaLZLMiWSymJlEgMAMQAaKgGIYUHoZWnXbqZLe/sIv/zx8B9G04Tvkl9FuNKe9O3jttc1H9cGc9M229puTbbcuLb5mbuT8O+PG5N59pPw5Pjltt53tsZq9NLufgyXXJcmPaX7Y1xbz85pDQikVzNFISGiBopISLSIKSNIomKNYozQ4xNYQCETohWYtVMKzWNRvVSdlemMXSvP6kiVR7Hqncc91GEJru9QeRbE55RO+2BzTifX4c+uZHOuWSM2jolEykj05ZZJtNNNpremnhpnVZi5OSWNRFNyiv40Ut8or+ZJNtczmYoycWpRbUotNNcU+0cnFOTPVJemRLO7WwUkr4JRjN4nFcIW88LsfE4mfK1m5tldEMTKZLIEAABgMQyoC64OTUYrMpNRiu9kZPuvQ30WjKuOpujtScdutOTSis7ty5mdamZ3W+PF3qZn28HU4TVcfZqiq49+PafmzE9/0q6EWncbYbozeJR5J9q8zwDyzU1+Y/Ren9OTP6AF0UysnGqtZsslGuC7ZSeEfXemvQVFNNdmlqnX6tf6jq5SUl11vVqcbt/FN7ayt2YmpO3LXJJZn9vjWkS6o9nwLGO6zrOb8xl1C5ZQnQ+35GyGa9q8+vH479MFU/8A4ylF9huikh71wvi5+qyijaCLijSEET3c741+qdcTtoqMaoHo6aHAxrTneHU+nRpdNnke5oujHLkT0Vp02j9K9HehobKnLDzwR4uXlsvU+U9bPl8PZ0LJLOH8D5/pPS4ezjhx8T9y6Q0lareYrhheJ+Y+kPR+y335eT1eLned97nTGuvp+f31YOG2J7mtrxk8m5H2sXtzcE0YyOmxHVb0JetHHpBqK00rnSt/+ZnONrZ/lb3ZPTmsvIkiGaSM2dso6NC8uVL4XR2F2Kxb4P47vM4pRxue5rc13l7TTUlxi1JeKeUbdJJddY1wk1ZH8s4qa/7seR4fNx1Zr9tZrkZLKZLPC2kBgBzjQgNIZ9v6K9OVujqbZuFlUPrbSjOuL4prnjB8Qd3Q8v8AOjF8LIzrfmv/AEZ1JqWV14teu5f9vpPSPplXKNUHKUYvLm22nu3JZ/U8IMcuaA8skk6j7+tW/l29DdIvS6ivUwhCydTcoRszsqWMKW7msnX/ALTauVWp0+ouu1deqrjFx1N1tqpnGxTjbWpNqMk1jwZ44jctcdZzfzY9vXaePqGmuVdELOushKVeFbOvH0XPfl7+Z4yM3KK5rPzF10R1a53ec/OmwzDr12MXXvkki+tcteTxz7dKKTOVWsam+0elcb5WfqO1M0hI4oyNYMly53yb9R6Ncz0dNPgeNXI7abTnrLF5tPr+iLkmsvsP1H0c1Vc4KK9pLtPxTR6nsPr+gelnW008M8PLjUs1n6T3t+a/UOlorYTXCL4eJ+fek98W8LG5Hsa70k2q3HKWVy7T4HpPXOWc9rPpcPLrm/lPhys6eRr5b2ePed+qt4nmXSPqccYrnlHaaimk5NRTe5Jvdv7j7q3pLo+Vs+i1PUdW9D/h0LpOldHq+EXZG/jtLNmVtd58HYznljyO/r2y69F0fG2m+zrHGzTVytlBwbrcEl/E4KUnlJc8Hms9CrpSyFFmlSplTbPrJbdNc5qeEtpTaysJbuw85nfPaJZrreNf/DabPj1Uf2wZbLk1GPGTUV4vcjXpGSds9n2YtVx/LCKgvlE83nWeuY1lysllMlnzWyAAA50Ahm0MqE3FqUd0otSi+9cCEMivT6QuSkpwX0LoqyL7+Eo+KZyPUy7l5Gmje3F6eTSy9uiT4Quxhxb5KS3eKRzTi03FppxbTT4prkZ9Z+na+RyX/JTtl2sWfEkY6crq35qhokpFRSKIRSILRaZmmUmSjaLNIyMIstMzR1QmdNczhjI3rkYsV6umt4HsaTV45nzlUzspuOVx2vb6SzpB9p5Gsv3vv3mD1DObUW53nbx567/6mitsOSyQTmYzkfWzHNMmYyKkzOTO2UTIgbYQi5NRisuTwkubOsRtoVhytfCmO0ux2PdFfv5HJJ53ve3vfidOrkopUwacYNucl9e3n5LgjkZ8vyeX33+PiN5hMljYmcGkgAAc4xAaQxiAiqO9P1hJcNTFYXJaiK5fnXzPPGBTWOKw1xT4p9gHYr4XLF8ti1bo6jG6S7LFz8Tn1GnnW9maw2sxecxmu2L5oCENEjIKRSZA0QWikyExkGiZaZkmWmSjaLNoyOeLNIsnQ64TN4WHDGRrGZnpXY7TOVhi5kuZZOgSkZyYpMhs+tx3uSudDZm2NsqmmU21Fbksyk90YrtbO0/CMkm3hJtvckt7Z0WPqU4p5uksTkuFS/li+1rixyvjWtml5k90ruD8ILku/icTPHz+T3/blqQhMGSzxtExMZLKABABgAhmkMBDIGAhhTOijVyithpWVN5dVmXHxjzjLvWDmQwO5aeqz3M9iX2Nz357Iz4Pz3nPdTKD2bIuD/EuPg+ZkdVOusitnKnDnCxbcPg+AHOho6eson7ULKX20tTr/tlvXkwjotr3VtNvYnLqbH/TPH6snQ50yjS3R2w9uuyPfstx+K3MyIKRaZmikQaplpmSZSYG6kWpHOmWn2b/AAJ0NtoTkXVpLZ+xXOS7cYj5t7hvSqPvbaofhg3fZ/bDcvNodDByHVVKe6EXLw4LxZq7aY+zCVr7b2lFd6hH92zK7WTksOWI8oR+jFeSPVxc/pnrpmzto6q4e8fWS+zre5fmlyXhvMb9TKS2d0YL2a4LEF5c33sxyJs58nLrfzVkDZOQZJzUMkbEAhMBFAAgAwAANIYAADAQyKYyRgMZIwGPAhkGtF86/dznDuhJxXw4HQukrvrSVndZCEl+mfmcaGgO1a2P1qNPLwjKH6Mtaur7tX5TmcCKRB3rVU/d4/8AMkP1qr7tX/fNnAikB3eupezRp4+MZS/Vj/xK76s1DuhCEF+mTiQ8ga3XSn7yUp/nk5JfEjJOQyA8iyLImwHkTYsiyAZE2DEACAkoBABQCAAMBiAqGMQAMAAimAhgMBDAYxDAaGIMkFIaJGBaHkjI8gWmVkjI8kFZFkWRZArIsiyLIDyLIZFkoMgIQAIAKAQCAYCADEAAqGgAAAYAQA0ABQMAAYIYACGAEDQ0AANDQAAIaGACYAAAIAABAAAxMQADEAFAJjABAAAf/9k=" alt="Ley de áreas animada">
+                <div class="texto">El planeta barre áreas iguales en tiempos iguales.</div>
+            </div>
+            <div class="panel">
+                <div class="texto" style="font-size:4rem;">🪐💨💨💨</div>
+                <div class="texto">Cerca del Sol → ¡va rapidísimo!</div>
+            </div>
+            <div class="panel">
+                <div class="texto" style="font-size:4rem;">🪐😴</div>
+                <div class="texto">Lejos del Sol → va lento como una tortuga espacial</div>
+            </div>
+            <div class="panel">
+                <div class="texto" style="font-size:1.8rem; color:#00ffff;">
+                    <strong>Segunda Ley:</strong><br>
+                    La línea que une al planeta y al Sol barre áreas iguales en tiempos iguales.<br>
+                    (¡Conservación del momento angular!)
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- =================== LEY 3 =================== -->
+    <div class="pagina" id="ley3">
+        <div class="header-ley">TERCERA LEY</div>
+        <div class="paneles">
+            <div class="panel">
+                <img src="d-law.svg/800px-Kepler-third-law.svg.png" alt="Gráfico T² ∝ a³">
+                <div class="texto">Kepler comparó períodos y distancias de todos los planetas…</div>
+            </div>
+            <div class="panel">
+                <div class="formula">T² ∝ a³</div>
+            </div>
+            <div class="panel">
+                <div class="texto" style="font-size:4rem;">🪐🌍🪐</div>
+                <div class="texto">¡Y descubrió la armonía matemática del sistema solar!</div>
+            </div>
+            <div class="panel">
+                <div class="texto" style="font-size:1.8rem; color:#ffd700;">
+                    <strong>Tercera Ley (1619):</strong><br>
+                    El cuadrado del período orbital (T²) es proporcional al cubo del semieje mayor (a³).<br><br>
+                    → T² / a³ = constante para todos los planetas.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="pie">
+        ¡Gracias Johannes Kepler!<br>
+        <span style="font-size:3rem;">🌟</span> Por enseñarnos que el universo baila con reglas matemáticas perfectas <span style="font-size:3rem;">🌟</span>
+    </div>
+
+</body>
+</html>
